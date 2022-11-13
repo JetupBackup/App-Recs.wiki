@@ -36,11 +36,11 @@
 
 App Name|Short Description|Setup
 :-------|:----------------|:----
-[Aniyomi](https://aniyomi.jmir.xyz/download/)|Tachiyomi fork for Anime
-[Cloudstream](https://github.com/recloudstream/cloudstream/releases)|Anime, Movies, TV.
-[Revanced](https://github.com/revanced/revanced-manager/releases)|App patcher for YouTube, Twitter, Spotify, TikTok, ect
-[Tachiyomi](https://tachiyomi.org/download/)|Manga reader
-[VancedMicroG](https://github.com/TeamVanced/VancedMicroG/releases)|Required for Revanced to work on non-root devices
+[Aniyomi](https://aniyomi.jmir.xyz/download/)|Tachiyomi fork for Anime|[Link](https://github.com/JetupBackup/App-Recs/wiki/Setup#aniyomi)
+[Cloudstream](https://github.com/recloudstream/cloudstream/releases)|Anime, Movies, TV.|[Link](https://github.com/JetupBackup/App-Recs/wiki/Setup#cloudstream)
+[Revanced](https://github.com/revanced/revanced-manager/releases)|App patcher for YouTube, Twitter, Spotify, TikTok, ect|[Link](https://github.com/JetupBackup/App-Recs/wiki/Setup#revanced-youtube)
+[Tachiyomi](https://tachiyomi.org/download/)|Manga reader|[Link](https://github.com/JetupBackup/App-Recs/wiki/Setup#tachiyomi)
+[VancedMicroG](https://github.com/TeamVanced/VancedMicroG/releases)|Required for Revanced to work on non-root devices|
 
 # Other
 
